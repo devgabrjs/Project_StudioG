@@ -16,24 +16,27 @@ header {
 }
 
 header nav {
-    margin-top: 5px;
+    margin-top: 10px;
+    height: 16px;
 }
 
 header nav a {
     display: inline-block;
     padding: 5px;
-    background-color: #fad2b2c9;
-    border-radius: 4px;
+    background-color: #9fced4;
+    border-radius: 4px 4px 0px 0px;
     text-decoration: none;
     color: rgb(82, 82, 82);
     transition: transform 0.2s ease;
     
 
+
 }
 
-header nav a:hover{
+header nav a:hover {
     transform: scale(1.03);
     filter: brightness(1.05);
+    background-color: #a4d2da;
     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.11);
 }
 
@@ -117,8 +120,8 @@ header nav a:hover{
     width: 200px;
     border-radius: 10px;
     background-color: rgb(255, 255, 255);
-     transition: transform 0.5s ease;
-     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.11);
+    transition: transform 0.5s ease;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.11);
 }
 
 .card:hover {
@@ -129,8 +132,31 @@ header nav a:hover{
 .card img {
     height: 200px;
     border-radius: 10px;
+}
+
+#name {
+    border-radius: 5px;
+    border-style: none;
+}
+
+#email {
+    border-radius: 5px;
+    border-style: none;
+}
+
+button {
+    border-radius: 2px;
+    border-style: none;
+}
+
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 4px 15px rgb(119, 255, 248);
+    background-color: aqua;
+    color: #ffffff;
 
 }
+
 
 footer {
     display: flex;
